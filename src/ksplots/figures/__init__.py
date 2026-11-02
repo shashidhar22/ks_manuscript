@@ -24,6 +24,7 @@ _REGISTRY: Dict[str, str] = {
     "s4": "ksplots.figures.supplementary.sfig_04_cos7",
     "s5": "ksplots.figures.supplementary.sfig_05_alluvial",
     "s6": "ksplots.figures.supplementary.sfig_06",
+    "s7": "ksplots.figures.supplementary.sfig_07_repertoire_overlap",
 }
 
 
