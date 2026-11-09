@@ -1,4 +1,4 @@
-"""Supplementary Figure 6 — column graphs (static image).
+"""Supplementary Figure 7 — column graphs (static image).
 
 This figure is two column-graph screenshots stitched together; there is nothing
 to compute. The image is committed as a packaged asset
@@ -29,7 +29,7 @@ def render(out_dir: Path) -> Path:
     ax.imshow(img)
     ax.axis("off")
 
-    out = Path(out_dir) / "Supplementary_Figure_06.pdf"
+    out = Path(out_dir) / "Supplementary_Figure_07.pdf"
     fig.savefig(out, dpi=_DPI)
     plt.close(fig)
     return out

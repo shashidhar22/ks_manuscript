@@ -1,4 +1,4 @@
-"""Supplementary Figure 4 — COS7 Jurkat reporter assays, ORF6 fine mapping.
+"""Supplementary Figure 5 — COS7 Jurkat reporter assays, ORF6 fine mapping.
 
 Reproduces FIGURES_IT.pptx Slide 4:
 
@@ -240,7 +240,7 @@ def render(out_dir: Path) -> Path:
         ncol=2, fontsize=14, frameon=False,
     )
 
-    out = Path(out_dir) / "Supplementary_Figure_04.pdf"
+    out = Path(out_dir) / "Supplementary_Figure_05.pdf"
     fig.savefig(out)
     plt.close(fig)
     return out

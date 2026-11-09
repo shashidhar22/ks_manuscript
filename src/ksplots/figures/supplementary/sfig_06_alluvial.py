@@ -1,4 +1,4 @@
-"""Supplementary Figure 5 — Clone tracking alluvials + COS7 reporter assays.
+"""Supplementary Figure 6 — Clone tracking alluvials + COS7 reporter assays.
 
 * **Panel A** — TRB clone tracking alluvial for subject 008_098 (HIV-, CR).
 * **Panel B** — TRB clone tracking alluvial for subject 008_002 (HIV+, PR).
@@ -567,7 +567,7 @@ def render(out_dir: Path) -> Path:
             ncol=len(ordered_legend), fontsize=18, frameon=False,
         )
 
-    out = Path(out_dir) / "Supplementary_Figure_05.pdf"
+    out = Path(out_dir) / "Supplementary_Figure_06.pdf"
     fig.savefig(out)
     plt.close(fig)
     return out
