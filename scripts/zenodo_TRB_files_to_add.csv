@@ -1,0 +1,41 @@
+subject,phenotype,repertoire_id,trb_repertoire_id,metadata_tsv_filename,source_file_found,name_match,note
+008_216,Endemic KS,008_216_V01,008_216_V1_11_28_18,008_216_V1_11_28_18.tsv,008_216_V1_11_28_18.tsv,exact,
+008_217,Epidemic KS,008_217_V01,008_217_PBMC_TRB,008_217_PBMC_TRB.tsv,008_217_PBMC_TRB.tsv,exact,
+008_218,Epidemic KS,008_218_V01,008_218_V1_4_2_19,008_218_V1_4_2_19.tsv,008_218_V1_4_2_19.tsv,exact,
+008_219,Endemic KS,008_219_V01,008_219_V1_3_13_19,008_219_V1_3_13_19.tsv,008_219_V1_3_13_19.tsv,exact,
+008_220,Epidemic KS,008_220_V01,008_220_V1_3_19_19,008_220_V1_3_19_19.tsv,008_220_V1_3_19_19.tsv,exact,
+008_221,Epidemic KS,008_221_V01,008_221_V1_3_26_19,008_221_V1_3_26_19.tsv,008_221_V1_3_26_19.tsv,exact,
+008_222,Endemic KS,008_222_V01,008_222_V1_4_2_19,008_222_V1_4_2_19.tsv,008_222_V1_4_2_19.tsv,exact,
+008_223,Epidemic KS,008_223_V01,008_223_V1_4_17_19,008_223_V1_4_17_19.tsv,008_223_V1_4_17_19.tsv,exact,
+008_226,Epidemic KS,008_226_V01,008_226_V1_4_17_19,008_226_V1_4_17_19.tsv,008_226_V1_4_17_19.tsv,exact,
+008_227,Epidemic KS,008_227_V01,008_227_V1_4_29_19,008_227_V1_4_29_19.tsv,008_227_V1_4_29_19.tsv,exact,
+008_229,Epidemic KS,008_229_V01,008_229_V01_07_05_19_R,008_229_V01_07_05_19_R.tsv,008_229_V01_07_05_19_R.tsv,exact,
+008_230,Epidemic KS,008_230_V01,008_230_V1_7_16_19,008_230_V1_7_16_19.tsv,008_230_V1_7_16_19.tsv,exact,
+008_231,Epidemic KS,008_231_V01,008_231_V1_7_10_19,008_231_V1_7_10_19.tsv,008_231_V1_7_10_19.tsv,exact,
+008_232,Epidemic KS,008_232_V01,008_232_V01_07_22_19_R,008_232_V01_07_22_19_R.tsv,008_232_V01_07_22_19_R.tsv,exact,
+008_233,Epidemic KS,008_233_V01,008_233_V1_8_5_19,008_233_V1_8_5_19.tsv,008_233_V1_8_5_19.tsv,exact,
+008_234,Endemic KS,008_234_V01,008_234_V1_9_2_19,008_234_V1_9_2_19.tsv,008_234_V1_9_2_19.tsv,exact,
+008_236,Endemic KS,008_236_V01,008_235_V1_10_8_19,008_235_V1_10_8_19.tsv,008_235_V1_10_8_19.tsv,exact,file name says 008_235 but molecular provenance = 008_236 blood
+008_237,Epidemic KS,008_237_V01,008_237_V1_11_13_19_r,008_237_V1_11_13_19_r.tsv,008_237_V1_11_13_19.tsv,stem (no _r),"source lacks the ""_r"" suffix used in metadata/parquet; same subject+date"
+008_238,Epidemic KS,008_238_V01,008_238_V1_10_14_19_r,008_238_V1_10_14_19_r.tsv,008_238_V1_10_14_19.tsv,stem (no _r),"source lacks the ""_r"" suffix used in metadata/parquet; same subject+date"
+008_239,Endemic KS,008_239_V01,008_239_V1_10_14_19_r,008_239_V1_10_14_19_r.tsv,008_239_V1_10_14_19.tsv,stem (no _r),"source lacks the ""_r"" suffix used in metadata/parquet; same subject+date"
+008_241,Endemic KS,008_241_V01,008_241_V1_10_31_19_r,008_241_V1_10_31_19_r.tsv,008_241_V1_10_31_19.tsv,stem (no _r),"source lacks the ""_r"" suffix used in metadata/parquet; same subject+date"
+008_242,Epidemic KS,008_242_V01,008_242_V1_11_12_19_r,008_242_V1_11_12_19_r.tsv,008_242_V1_11_12_19.tsv,stem (no _r),"source lacks the ""_r"" suffix used in metadata/parquet; same subject+date"
+008_243,Epidemic KS,008_243_V01,008_243_V1_10_31_19,008_243_V1_10_31_19.tsv,008_243_V1_10_31_19.tsv,exact,
+008_244,Epidemic KS,008_244_V01,008_244_V1_11_7_19_r,008_244_V1_11_7_19_r.tsv,008_244_V1_11_7_19.tsv,stem (no _r),"source lacks the ""_r"" suffix used in metadata/parquet; same subject+date"
+008_245,Endemic KS,008_245_V01,008_245_V1_11_14_19,008_245_V1_11_14_19.tsv,008_245_V1_11_14_19.tsv,exact,
+008_246,Epidemic KS,008_246_V01,008_246_V1_12_2_19_r,008_246_V1_12_2_19_r.tsv,008_246_V1_12_2_19.tsv,stem (no _r),"source lacks the ""_r"" suffix used in metadata/parquet; same subject+date"
+008_247,Epidemic KS,008_247_V01,008_247_V1_12_10_19,008_247_V1_12_10_19.tsv,008_247_V1_12_10_19.tsv,exact,
+008_248,Epidemic KS,008_248_V01,008_248_V1_1_6_20,008_248_V1_1_6_20.tsv,008_248_V1_1_6_20.tsv,exact,
+008_250,Endemic KS,008_250_V01,008_250_V1_1_16_20,008_250_V1_1_16_20.tsv,008_250_V1_1_16_20.tsv,exact,
+008_251,Epidemic KS,008_251_V01,008_251_V1_1_27_20,008_251_V1_1_27_20.tsv,008_251_V1_1_27_20.tsv,exact,
+008_252,Endemic KS,008_252_V01,008_252_V1_2_20_20,008_252_V1_2_20_20.tsv,008_252_V1_2_20_20.tsv,exact,
+008_253,Epidemic KS,008_253_V01,008_253_V1_2_20_20,008_253_V1_2_20_20.tsv,008_253_V1_2_20_20.tsv,exact,
+008_254,Epidemic KS,008_254_V01,008_254_V1_2_17_20,008_254_V1_2_17_20.tsv,008_254_V1_2_17_20.tsv,exact,
+008_255,Epidemic KS,008_255_V01,008_255_V1_3_2_20,008_255_V1_3_2_20.tsv,008_255_V1_3_2_20.tsv,exact,
+008_256,Epidemic KS,008_256_V01,008_256_V1_3_19_20,008_256_V1_3_19_20.tsv,008_256_V1_3_19_20.tsv,exact,
+008_257,Epidemic KS,008_257_V01,008_257_V1_3_19_20,008_257_V1_3_19_20.tsv,008_257_V1_3_19_20.tsv,exact,
+008_258,Endemic KS,008_258_V01,008_258_V1_10_22_21,008_258_V1_10_22_21.tsv,008_258_V1_10_22_21.tsv,exact,
+008_260,Endemic KS,008_260_V01,008_260_V1_11_17_20,008_260_V1_11_17_20.tsv,008_260_V1_11_17_20.tsv,exact,
+008_261,Endemic KS,008_261_V01,008_261_2_11_21_PBMC,008_261_2_11_21_PBMC.tsv,008_261_2_11_21_PBMC.tsv,exact,
+008_264,Endemic KS,008_264_V01,008_264_V1_5_6_21,008_264_V1_5_6_21.tsv,008_264_V1_5_6_21.tsv,exact,
