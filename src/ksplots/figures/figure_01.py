@@ -328,7 +328,8 @@ def _draw_boxed_label(ax, x: float, y: float, w: float, h: float, text: str,
 
 def _draw_panel(fig, ax, mat: pd.DataFrame, row_spans, col_spans, vmax: float,
                 panel_title: str, show_row_labels: bool, cohort_box_width: float,
-                name_lookup: dict[str, str], title_x: float | None = None):
+                name_lookup: dict[str, str], title_x: float | None = None,
+                title_loc: str = "left"):
     arr = np.log2(mat.to_numpy(dtype=float) + 1.0)
     im = ax.imshow(arr, aspect="auto", cmap="viridis", interpolation="nearest",
                    vmin=0, vmax=vmax)
@@ -343,7 +344,7 @@ def _draw_panel(fig, ax, mat: pd.DataFrame, row_spans, col_spans, vmax: float,
     if show_row_labels:
         sample_labels = [_sample_label(s) for s in mat.index]
         ax.set_yticks(np.arange(len(sample_labels)))
-        ax.set_yticklabels(sample_labels, fontsize=13)
+        ax.set_yticklabels(sample_labels, fontsize=18)
         ax.tick_params(axis="y", length=0, pad=4)
         for lbl in ax.get_yticklabels():
             lbl.set_clip_on(False)
@@ -371,7 +372,7 @@ def _draw_panel(fig, ax, mat: pd.DataFrame, row_spans, col_spans, vmax: float,
             box_h_pt = (y1 - y0) * ax_h_pt
             n_lines = 3
             fit = box_h_pt * _COHORT_LABEL_FILL / (n_lines * 1.2)
-            fontsize = max(12.0, min(_COHORT_LABEL_MAX_SIZE, fit))
+            fontsize = max(17.0, min(_COHORT_LABEL_MAX_SIZE, fit))
             _draw_boxed_label(
                 ax,
                 x=-cohort_box_width - 0.07,
@@ -394,14 +395,20 @@ def _draw_panel(fig, ax, mat: pd.DataFrame, row_spans, col_spans, vmax: float,
             w=x1 - x0,
             h=0.018,
             text=label,
-            fontsize=20,
+            fontsize=26,
         )
 
     # title_x (axes-fraction left edge) lets a narrow panel's title be pulled
     # left so it doesn't overshoot into the right margin (loc="left" default = 0).
-    title_kw = {} if title_x is None else {"x": title_x}
-    ax.set_title(panel_title, loc="left", fontweight="bold", fontsize=26, pad=58,
-                 **title_kw)
+    if title_loc == "right":
+        # Narrow right-hand panel (HIV): right-align the title to the axis's
+        # right edge so a large font doesn't overrun the page margin.
+        ax.set_title(panel_title, loc="right", fontweight="bold", fontsize=46,
+                     pad=64)
+    else:
+        title_kw = {} if title_x is None else {"x": title_x}
+        ax.set_title(panel_title, loc="left", fontweight="bold", fontsize=46, pad=64,
+                     **title_kw)
     return im
 
 
@@ -431,7 +438,13 @@ def render(out_dir: Path) -> Path:
         width_ratios=[n_kshv_genes, max(n_hiv_genes, 6), 1.0],
         height_ratios=[1, 1],
         wspace=0.04, hspace=0.6, figure=fig,
-        left=0.24, right=0.96, top=0.94, bottom=0.06,
+        # left/right tightened from 0.24/0.96 to reclaim ~7% dead whitespace on
+        # the left and pull the HIV colorbar + its tick/label stack back in from
+        # the right page edge (was clipped). The cohort boxes extend ~0.27x the
+        # KSHV panel width to the left of `left`, and the colorbar label extends
+        # ~0.05 (fig frac) to the right of `right`; these values land both sides
+        # at a clean ~1.5-2% margin.
+        left=0.19, right=0.93, top=0.94, bottom=0.06,
     )
     ax_k = fig.add_subplot(gs[:, 0])
     ax_h = fig.add_subplot(gs[:, 1])
@@ -445,14 +458,14 @@ def render(out_dir: Path) -> Path:
     im_h = _draw_panel(fig, ax_h, hiv_mat, hiv_rows, hiv_cols, vmax=0.4,
                        panel_title="B.  HIV gene expression",
                        show_row_labels=False, cohort_box_width=0.0,
-                       name_lookup=name_lookup, title_x=-0.6)
+                       name_lookup=name_lookup, title_loc="right")
 
     cb_k = fig.colorbar(im_k, cax=cax_k)
-    cb_k.set_label("KSHV log2(TPM + 1)", fontsize=17)
-    cb_k.ax.tick_params(labelsize=15)
+    cb_k.set_label("KSHV log2(TPM + 1)", fontsize=38)
+    cb_k.ax.tick_params(labelsize=32)
     cb_h = fig.colorbar(im_h, cax=cax_h)
-    cb_h.set_label("HIV log2(TPM + 1)", fontsize=17)
-    cb_h.ax.tick_params(labelsize=15)
+    cb_h.set_label("HIV log2(TPM + 1)", fontsize=38)
+    cb_h.ax.tick_params(labelsize=32)
 
     out = Path(out_dir) / "Figure_01.pdf"
     fig.savefig(out)

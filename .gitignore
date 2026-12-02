@@ -18,3 +18,6 @@ __pycache__/
 
 # Local virtual environment
 .venv/
+
+# Raw TRB .tsv staged for Zenodo deposit (data lives in Zenodo, not git)
+scripts/zenodo_pbmc_to_add/

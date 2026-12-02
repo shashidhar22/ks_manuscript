@@ -20,10 +20,13 @@ _REGISTRY: Dict[str, str] = {
     "5": "ksplots.figures.figure_05_wetlab",
     "6": "ksplots.figures.figure_06_pel",
     "7": "ksplots.figures.figure_07",
-    "s3": "ksplots.figures.supplementary.sfig_03_specific_lysis",
-    "s4": "ksplots.figures.supplementary.sfig_04_cos7",
-    "s5": "ksplots.figures.supplementary.sfig_05_alluvial",
-    "s6": "ksplots.figures.supplementary.sfig_06",
+    "s3": "ksplots.figures.supplementary.sfig_03_three_way_overlap",
+    "s4": "ksplots.figures.supplementary.sfig_04_specific_lysis",
+    "s5": "ksplots.figures.supplementary.sfig_05_cos7",
+    "s6": "ksplots.figures.supplementary.sfig_06_alluvial",
+    "s7": "ksplots.figures.supplementary.sfig_07",
+    # Retired (not in the final figure set; modules kept on disk, unregistered):
+    #   sfig_07_repertoire_overlap, sfig_08_tumor_blood_overlap, sfig_09_overlap_summary
 }
 
 

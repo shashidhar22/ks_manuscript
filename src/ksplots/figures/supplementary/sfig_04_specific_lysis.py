@@ -1,4 +1,4 @@
-"""Supplementary Figure 3 — Specific-lysis titration curves (CRA).
+"""Supplementary Figure 4 — Specific-lysis titration curves (CRA).
 
 Ported from ``specific_lysis_curve.R``. Two stacked panels (A over B), each a
 chromium-release-style peptide titration:
@@ -135,7 +135,7 @@ def render(out_dir: Path) -> Path:
         _draw_lysis(ax, p["conc"], p["lysis"], p["ctrl"],
                     p["ylim_top"], p["letter"], p["labels"])
 
-    out = Path(out_dir) / "Supplementary_Figure_03.pdf"
+    out = Path(out_dir) / "Supplementary_Figure_04.pdf"
     fig.savefig(out)
     plt.close(fig)
     return out
